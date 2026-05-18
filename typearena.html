@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TypeArena</title>
+
+    <link rel="stylesheet"
+          href="velocitystyle.css">
+
+</head>
+
+<body>
+
+    <div class="arena-container">
+
+        <h1>TypeArena</h1>
+
+        <div class="stats-box">
+
+            <div>
+                Time:
+                <span id="timeValue">
+                    60
+                </span>s
+            </div>
+
+            <div>
+                WPM:
+                <span id="wpmValue">
+                    0
+                </span>
+            </div>
+
+            <div>
+                Accuracy:
+                <span id="accuracyValue">
+                    100
+                </span>%
+            </div>
+
+        </div>
+
+        <div id="textDisplay"
+             class="text-display">
+
+        </div>
+
+        <textarea id="typingInput"
+                  placeholder="Start typing here...">
+
+        </textarea>
+
+        <button onclick="restartArena()">
+            Restart
+        </button>
+
+    </div>
+
+    <script src="speedlogic.js"></script>
+
+</body>
+
+</html>
